@@ -1,0 +1,45 @@
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcworkspace
+*.xcodeproj
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj
+*.vcxproj.filters
+
+# Generated files
+*.generated.h
+*.gen.cpp
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.lib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 포함시킬 것들 (명시적 허용)
+!Source/
+!Content/
+!Config/
+!*.uproject
